@@ -5,7 +5,7 @@ No comment.
 # Benammon
 
 `yhwh benammon [PATH]` opens the GTK workspace through
-[Sinammon](https://github.com/the-third-mountain/yhwh-sinammon).
+[yhwh-gtk](https://github.com/new-human-shell/yhwh-gtk).
 `yhwh benammon --session` starts the X11 desktop environment with its
 YHWH workspace, Cinnamon panels, Muffin, and Nemo. The session also appears
 as **Benammon** in display managers configured to read your install prefix.

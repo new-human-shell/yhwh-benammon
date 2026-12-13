@@ -20,10 +20,10 @@ case "${1:-}" in
         exit 1
         ;;
     *)
-        if command -v yhwh-sinammon >/dev/null 2>&1; then
-            exec yhwh-sinammon --desktop-launch "$@"
+        if command -v yhwh-gtk >/dev/null 2>&1; then
+            exec yhwh-gtk --desktop-launch "$@"
         fi
-        printf '%s\n' 'Install the Sinammon GTK workspace with yhwh install sinammon first.' >&2
+        printf '%s\n' 'Install the GTK workspace with yhwh install gtk first.' >&2
         exit 1
         ;;
 esac
