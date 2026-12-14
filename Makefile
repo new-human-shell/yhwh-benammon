@@ -34,3 +34,7 @@ install: build
 
 uninstall:
 	"$(PYTHON)" scripts/install-benammon.py uninstall "$(DESTDIR)$(PREFIX)"
+
+
+.PHONY: db
+db: ; @cat -- README.md
